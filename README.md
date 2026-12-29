@@ -1,71 +1,75 @@
+<p align="center">
+  <b>简体中文</b> | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.en.md">English</a>
+</p>
+
 # 壹字（ONE_WORD_BOT）
 
-> **「天地有大美而不言，萬象歸一，一字足以蔽之。」**  
-> — *《大一字論·開宗明義》*
+> **“天地有大美而不言，万象归一，一字足以蔽之。”**  
+> — *《大一字论·开宗明义》*
 
-世人皆言多言數窮，喋喋不休而不得其要。古有莊周夢蝶，不知周之夢為蝴蝶與，蝴蝶之夢為周與；又有鬼谷子論捭闔陰陽，謂「藏於九地之下，動於九天之上」。  
-至於近代坊間所謂「大睡理論」，無非萬慮皆空、化繁為簡；今本專案更進一步，融匯諸子百家之餘緒，去蕪存菁，昇華為——**《大一字理論》**：
+世人皆言多言数穷，喋喋不休而不得其要。古有庄周梦蝶，不知周之梦为蝴蝶与，蝴蝶之梦为周与；又有鬼谷子论捭阖阴阳，谓“藏于九地之下，动于九天之上”。  
+至于近代坊间所谓“大睡理论”，无非万虑皆空、化繁为简；今本项目更进一步，融汇诸子百家之余绪，去芜存菁，升华为——**《大一字理论》**：
 
-**不論汝問天、問地、問加班、問姻緣、問今晚吃何物，吾皆不與汝長篇大論。**  
+**不论汝问天、问地、问加班、问姻缘、问今晚吃何物，吾皆不与汝长篇大论。**  
 **唯以一字示之。**
 
-多一字則贅，少一字則啞；繁體正統為骨，生僻古字為魂，佐以東瀛假名漢字以為奇兵。大道至簡，莫過於此。
+多一字则赘，少一字则哑；繁体正统为骨，生僻古字为魂，佐以东瀛假名汉字以为奇兵。大道至简，莫过于此。
 
 ---
 
-## 壹、核心法門（雙軌機制）
+## 壹、核心法门（双轨机制）
 
-### 一、問卦式・群體共振演算法（`@Bot` / 回覆 Bot / `/ask`）
-莊子曰：「大知閒閒，小知間間。」世間一切言語皆為氣機流轉。  
-當閣下 `@ONE_WORD_BOT` 或以 `/ask` 叩問時，系統將採集**當下言辭**與**群內近期言語特徵之殘響**，匯入 SHA-256 混沌之鼎，再依所選演算法投射至固定字號之《壹字寶鑑》（`data/trad_dict.json`，凡 2,128 字）：
+### 一、问卦式・群体共振算法（`@Bot` / 回复 Bot / `/ask`）
+庄子曰：“大知闲闲，小知间间。”世间一切言语皆为气机流转。  
+当阁下 `@ONE_WORD_BOT` 或以 `/ask` 叩问时，系统将采集**当下言辞**与**群内近期言语特征之残响**，汇入 SHA-256 混沌之鼎，再依所选算法投射至固定字号之《壹字宝鉴》（`data/trad_dict.json`，凡 2,128 字）：
 
-| 法門（`ALGO_MODE`） | 哲學詮釋 | 工程實現 |
+| 法门（`ALGO_MODE`） | 哲学诠释 | 工程实现 |
 | :--- | :--- | :--- |
-| **`gaussian`（預設・中庸鐘形）** | 執兩用中，正而不偏；偶有奇變，如神來之筆 | 對稱分層字庫 + 正態分佈採樣（越界鏡像折疊），中心多出常用繁體，長尾偶降生僻古字與日文 |
-| **`permute_hash`（乾坤洗牌）** | 牽一髮而動全身，差之毫釐，謬以千里 | UTF-8 位元組 Fisher-Yates 確定性洗牌 + 多項式滾動雜湊 |
-| **`pool_resonance`（眾聲共振）** | 君子之交，隨群氣而浮沉；同聲相應，同氣相求 | 近期群內輸入特徵 XOR 滾算偏移 `mu_shift`，同一句話隨群組氛圍緩緩漂移 |
+| **`gaussian`（默认・中庸钟形）** | 执两用中，正而不偏；偶有奇变，如神来之笔 | 对称分层字库 + 正态分布采样（越界镜像折叠），中心多出常用繁体，长尾偶降生僻古字与日文 |
+| **`permute_hash`（乾坤洗牌）** | 牵一发而动全身，差之毫厘，谬以千里 | UTF-8 字节 Fisher-Yates 确定性洗牌 + 多项式滚动哈希 |
+| **`pool_resonance`（众声共振）** | 君子之交，随群气而浮沉；同声相应，同气相求 | 近期群内输入特征 XOR 滚算偏移 `mu_shift`，同一句话随群组氛围缓缓漂移 |
 
-> **字庫《壹字寶鑑》分層（2,128 字，固定字號）**  
-> 中宮：`common_trad` 常用繁體 **1,330 字**（穩重可讀）  
-> 兩翼：`literary_trad` 文學繁體 **203 字** ＋ `jp_kanji` 和風漢字/國字 **170 字**（意境初顯）  
-> 絕域：`archaic` 生僻古字 **333 字** ＋ `jp_kana` 東瀛假名 **92 字**（長尾天啟）
+> **字库《壹字宝鉴》分层（2,128 字，固定字号）**  
+> 中宫：`common_trad` 常用繁体 **1,330 字**（稳重可读）  
+> 两翼：`literary_trad` 文学繁体 **203 字** ＋ `jp_kanji` 和风汉字/国字 **170 字**（意境初显）  
+> 绝域：`archaic` 生僻古字 **333 字** ＋ `jp_kana` 东瀛假名 **92 字**（长尾天启）
 
-### 二、藏鋒式・私密暗號映射（全頻道被動監聽）
-鬼谷子曰：「聖人之道陰，愚人之道陽。」  
-群友可透過 `/secret add` 秘設一條映射——**「凡群內任何人出言包含（或等於）某字某詞，即應以指定之單字」**：
+### 二、藏锋式・私密暗号映射（全频道被动监听）
+鬼谷子曰：“圣人之道阴，愚人之道阳。”  
+群友可通过 `/secret add` 秘设一条映射——**“凡群内任何人出言包含（或等于）某字某词，即应以指定之单字”**：
 
-- **全群皆應，唯設者自知**：一旦成規，不待 `@Bot`，凡有觸發者皆應之一字；然規矩本身藏於九地之下，外人無從窺探。
-- **覆蓋有度，五易而定**：同觸發詞採**後來居上（更新優先）**原則；然大道不宜朝令夕改，每條觸發詞**最多覆蓋更新 5 次**，五易之後即行鎖定，且不洩露前任設者與原定之字。
-- **靜默防測**：命中暗號與演算法回應走同一條單字守衛出口，並施以 `0.3s ~ 1.1s` 隨機微抖動，杜絕側信道揣測。
-
----
-
-## 貳、奉行「零成本」之清靜無為
-
-老子云：「少則得，多則惑。」  
-本 Bot 預設 **100% 純本地零成本演算法（\$0）**，無須燃燒 Token 亦能日夜不息。  
-若日後欲開天眼，專案亦預留 `deepseek-flash` 低成本擴展鉤子（`LLM_ENABLED=true`）：
-- 固定 System Prompt 前綴以命中自動 Context Caching
-- 硬鎖 `max_tokens=4`
-- 內建每日呼叫上限與費用熔斷器，超額自動無縫回退至本地法門
+- **全群皆应，唯设者自知**：一旦成规，不待 `@Bot`，凡有触发者皆应之一字；然规矩本身藏于九地之下，外人无从窥探。
+- **覆盖有度，五易而定**：同触发词采**后来居上（更新优先）**原则；然大道不宜朝令夕改，每条触发词**最多覆盖更新 5 次**，五易之后即行锁定，且不泄露前任设者与原定之字。
+- **静默防测**：命中暗号与算法回应走同一条单字守卫出口，并施以 `0.3s ~ 1.1s` 随机微抖动，杜绝侧信道揣测。
 
 ---
 
-## 參、斜線法旨（指令一覽）
+## 贰、奉行“零成本”之清静无为
 
-| 指令 | 可見範圍 | 用途 |
+老子云：“少则得，多则惑。”  
+本 Bot 默认 **100% 纯本地零成本算法（\$0）**，无须燃烧 Token 亦能日夜不息。  
+若日后欲开天眼，项目亦预留 `deepseek-flash` 低成本扩展钩子（`LLM_ENABLED=true`）：
+- 固定 System Prompt 前缀以命中自动 Context Caching
+- 硬锁 `max_tokens=4`
+- 内建每日调用上限与费用熔断器，超额自动无缝回退至本地法门
+
+---
+
+## 叁、斜线法旨（指令一览）
+
+| 指令 | 可见范围 | 用途 |
 | :--- | :--- | :--- |
-| `/ask <text>` | 公開 | 以一句話叩問《壹字寶鑑》，回你一字 |
-| `/secret add <trigger> <output_char> [substring\|exact]` | **僅本人可見** | 秘設或覆蓋暗號映射（同觸發詞最多更新 5 次） |
-| `/secret list` | **僅本人可見** | 查閱本人所持之生效暗號 |
-| `/secret del <rule_id>` | **僅本人可見** | 抹除本人所持之暗號 |
-| `/stats` | **僅管理員可見** | 檢視字庫版本與 API 用量 |
+| `/ask <text>` | 公开 | 以一句话叩问《壹字宝鉴》，回你一字 |
+| `/secret add <trigger> <output_char> [substring\|exact]` | **仅本人可见** | 秘设或覆盖暗号映射（同触发词最多更新 5 次） |
+| `/secret list` | **仅本人可见** | 查阅本人所持之生效暗号 |
+| `/secret del <rule_id>` | **仅本人可见** | 抹除本人所持之暗号 |
+| `/stats` | **仅管理员可见** | 检视字库版本与 API 用量 |
 
 ---
 
-## 肆、開壇部署（VPS 7×24 常駐推薦）
+## 肆、开坛部署（VPS 7×24 常驻推荐）
 
-> **前置必備**：於 Discord Developer Portal → **Bot** → 開啟 **`MESSAGE CONTENT INTENT`**，否則被動監聽之暗號法門無法觀測凡間言談。
+> **前置必备**：于 Discord Developer Portal → **Bot** → 开启 **`MESSAGE CONTENT INTENT`**，否则被动监听之暗号法门无法观测凡间言谈。
 
 ```bash
 git clone https://github.com/whgugug/ONE_WORD_BOT.git
@@ -75,13 +79,13 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
 cp .env.example .env
-# 編輯 .env，填入你的 DISCORD_TOKEN（切勿提交 .env 至倉庫）
+# 编辑 .env，填入你的 DISCORD_TOKEN（切勿提交 .env 至仓库）
 nano .env
 
 python main.py
 ```
 
-### 以 `systemd` 永生常駐（Ubuntu/Debian）
+### 以 `systemd` 永生常驻（Ubuntu/Debian）
 ```bash
 cat <<EOF > /etc/systemd/system/one-word-bot.service
 [Unit]
@@ -106,45 +110,45 @@ systemctl enable --now one-word-bot
 journalctl -u one-word-bot -f
 ```
 
-> 亦可透過 [notebooks/colab_runner.ipynb](notebooks/colab_runner.ipynb) 掛載 Google Drive 於 Colab 試行（唯 Colab 免費版有閒置斷連限制，長久之道仍推 VPS）。
+> 亦可通过 [notebooks/colab_runner.ipynb](notebooks/colab_runner.ipynb) 挂载 Google Drive 于 Colab 试行（唯 Colab 免费版有闲置断连限制，长久之道仍推 VPS）。
 
 ---
 
-## 伍、自定義字庫與單元測試
+## 伍、自定义字库与单元测试
 
 ```bash
-# 重新構築字庫（可選 --common-file 匯入更多常用繁體字）
+# 重新构筑字库（可选 --common-file 导入更多常用繁体字）
 python scripts/build_dict.py
 
-# 執行核心單元測試（字庫分層、三大演算法、單字守衛、五次覆蓋鎖、熔斷器）
+# 执行核心单元测试（字库分层、三大算法、单字守卫、五次覆盖锁、熔断器）
 python -m unittest discover -s tests -v
 ```
 
 ---
 
-## 陸、目錄結構
+## 陆、目录结构
 
 ```text
 ONE_WORD_BOT/
-├── config.py                 # 環境變數與法門參數
-├── main.py                   # 啟動入口
+├── config.py                 # 环境变量与法门参数
+├── main.py                   # 启动入口
 ├── bot/
-│   ├── discord_client.py     # 雙軌監聽、冷卻、隨機微抖動
-│   └── commands.py           # /ask, /secret, /stats 斜線指令
+│   ├── discord_client.py     # 双轨监听、冷却、随机微抖动
+│   └── commands.py           # /ask, /secret, /stats 斜线指令
 ├── core/
-│   ├── normalizer.py         # 清洗與 OpenCC 簡繁歸一
-│   ├── dict_loader.py        # 《壹字寶鑑》字號查詢
-│   ├── algo_engine.py        # 正態 / 混洗 / 群體共振引擎
-│   ├── rule_engine.py        # 暗號仲裁引擎
-│   ├── output_guard.py       # 嚴格單字守衛
-│   └── llm_client.py         # DeepSeek 可選低成本擴展（預設關閉）
+│   ├── normalizer.py         # 清洗与 OpenCC 简繁归一
+│   ├── dict_loader.py        # 《壹字宝鉴》字号查询
+│   ├── algo_engine.py        # 正态 / 混洗 / 群体共振引擎
+│   ├── rule_engine.py        # 暗号仲裁引擎
+│   ├── output_guard.py       # 严格单字守卫
+│   └── llm_client.py         # DeepSeek 可选低成本扩展（默认关闭）
 ├── storage/db.py             # SQLite (WAL) 持久化
-├── scripts/build_dict.py     # 字典構築腳本
-├── data/trad_dict.json       # 固定字號混合字庫
+├── scripts/build_dict.py     # 字典构筑脚本
+├── data/trad_dict.json       # 固定字号混合字库
 ├── notebooks/colab_runner.ipynb
 └── tests/test_core.py
 ```
 
 ---
 
-*萬法歸宗，不立文字，唯留一字。*
+*万法归宗，不立文字，唯留一字。*
