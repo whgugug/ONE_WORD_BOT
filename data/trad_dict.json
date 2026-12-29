@@ -1,0 +1,10653 @@
+{
+  "version": "v1.1-trad-archaic-jp",
+  "count": 2128,
+  "pool_counts": {
+    "jp_kana": 92,
+    "archaic": 333,
+    "jp_kanji": 170,
+    "literary_trad": 203,
+    "common_trad": 1330
+  },
+  "chars": [
+    {
+      "idx": 0,
+      "char": "あ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 1,
+      "char": "う",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2,
+      "char": "お",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 3,
+      "char": "き",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 4,
+      "char": "け",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 5,
+      "char": "さ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 6,
+      "char": "す",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 7,
+      "char": "そ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 8,
+      "char": "ち",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 9,
+      "char": "て",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 10,
+      "char": "な",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 11,
+      "char": "ぬ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 12,
+      "char": "の",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 13,
+      "char": "ひ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 14,
+      "char": "へ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 15,
+      "char": "ま",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 16,
+      "char": "む",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 17,
+      "char": "も",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 18,
+      "char": "ゆ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 19,
+      "char": "ら",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 20,
+      "char": "る",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 21,
+      "char": "ろ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 22,
+      "char": "を",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 23,
+      "char": "ア",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 24,
+      "char": "ウ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 25,
+      "char": "オ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 26,
+      "char": "キ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 27,
+      "char": "ケ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 28,
+      "char": "サ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 29,
+      "char": "ス",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 30,
+      "char": "ソ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 31,
+      "char": "チ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 32,
+      "char": "テ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 33,
+      "char": "ナ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 34,
+      "char": "ヌ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 35,
+      "char": "ノ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 36,
+      "char": "ヒ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 37,
+      "char": "ヘ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 38,
+      "char": "マ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 39,
+      "char": "ム",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 40,
+      "char": "モ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 41,
+      "char": "ユ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 42,
+      "char": "ラ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 43,
+      "char": "ル",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 44,
+      "char": "ロ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 45,
+      "char": "ヲ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 46,
+      "char": "龘",
+      "pool": "archaic"
+    },
+    {
+      "idx": 47,
+      "char": "麤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 48,
+      "char": "爨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 49,
+      "char": "鱻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 50,
+      "char": "雥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 51,
+      "char": "厸",
+      "pool": "archaic"
+    },
+    {
+      "idx": 52,
+      "char": "氼",
+      "pool": "archaic"
+    },
+    {
+      "idx": 53,
+      "char": "芔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 54,
+      "char": "茻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 55,
+      "char": "朣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 56,
+      "char": "曨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 57,
+      "char": "晢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 58,
+      "char": "昉",
+      "pool": "archaic"
+    },
+    {
+      "idx": 59,
+      "char": "昊",
+      "pool": "archaic"
+    },
+    {
+      "idx": 60,
+      "char": "熻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 61,
+      "char": "燔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 62,
+      "char": "燾",
+      "pool": "archaic"
+    },
+    {
+      "idx": 63,
+      "char": "爝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 64,
+      "char": "爼",
+      "pool": "archaic"
+    },
+    {
+      "idx": 65,
+      "char": "牜",
+      "pool": "archaic"
+    },
+    {
+      "idx": 66,
+      "char": "犧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 67,
+      "char": "狤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 68,
+      "char": "猻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 69,
+      "char": "玃",
+      "pool": "archaic"
+    },
+    {
+      "idx": 70,
+      "char": "玠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 71,
+      "char": "琁",
+      "pool": "archaic"
+    },
+    {
+      "idx": 72,
+      "char": "琈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 73,
+      "char": "琋",
+      "pool": "archaic"
+    },
+    {
+      "idx": 74,
+      "char": "瑑",
+      "pool": "archaic"
+    },
+    {
+      "idx": 75,
+      "char": "瑥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 76,
+      "char": "瑸",
+      "pool": "archaic"
+    },
+    {
+      "idx": 77,
+      "char": "瑺",
+      "pool": "archaic"
+    },
+    {
+      "idx": 78,
+      "char": "璆",
+      "pool": "archaic"
+    },
+    {
+      "idx": 79,
+      "char": "璇",
+      "pool": "archaic"
+    },
+    {
+      "idx": 80,
+      "char": "璉",
+      "pool": "archaic"
+    },
+    {
+      "idx": 81,
+      "char": "璕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 82,
+      "char": "璝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 83,
+      "char": "璟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 84,
+      "char": "璡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 85,
+      "char": "璦",
+      "pool": "archaic"
+    },
+    {
+      "idx": 86,
+      "char": "璫",
+      "pool": "archaic"
+    },
+    {
+      "idx": 87,
+      "char": "璵",
+      "pool": "archaic"
+    },
+    {
+      "idx": 88,
+      "char": "璹",
+      "pool": "archaic"
+    },
+    {
+      "idx": 89,
+      "char": "璽",
+      "pool": "archaic"
+    },
+    {
+      "idx": 90,
+      "char": "瓀",
+      "pool": "archaic"
+    },
+    {
+      "idx": 91,
+      "char": "瓆",
+      "pool": "archaic"
+    },
+    {
+      "idx": 92,
+      "char": "瓌",
+      "pool": "archaic"
+    },
+    {
+      "idx": 93,
+      "char": "瓔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 94,
+      "char": "瓖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 95,
+      "char": "瓞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 96,
+      "char": "瓠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 97,
+      "char": "瓤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 98,
+      "char": "瓬",
+      "pool": "archaic"
+    },
+    {
+      "idx": 99,
+      "char": "瓴",
+      "pool": "archaic"
+    },
+    {
+      "idx": 100,
+      "char": "瓵",
+      "pool": "archaic"
+    },
+    {
+      "idx": 101,
+      "char": "甁",
+      "pool": "archaic"
+    },
+    {
+      "idx": 102,
+      "char": "甄",
+      "pool": "archaic"
+    },
+    {
+      "idx": 103,
+      "char": "甈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 104,
+      "char": "甋",
+      "pool": "archaic"
+    },
+    {
+      "idx": 105,
+      "char": "甎",
+      "pool": "archaic"
+    },
+    {
+      "idx": 106,
+      "char": "甑",
+      "pool": "archaic"
+    },
+    {
+      "idx": 107,
+      "char": "甓",
+      "pool": "archaic"
+    },
+    {
+      "idx": 108,
+      "char": "甖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 109,
+      "char": "甚",
+      "pool": "archaic"
+    },
+    {
+      "idx": 110,
+      "char": "甞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 111,
+      "char": "甠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 112,
+      "char": "甤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 113,
+      "char": "甦",
+      "pool": "archaic"
+    },
+    {
+      "idx": 114,
+      "char": "閽",
+      "pool": "archaic"
+    },
+    {
+      "idx": 115,
+      "char": "闡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 116,
+      "char": "闞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 117,
+      "char": "闠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 118,
+      "char": "闤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 119,
+      "char": "阠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 120,
+      "char": "阬",
+      "pool": "archaic"
+    },
+    {
+      "idx": 121,
+      "char": "阮",
+      "pool": "archaic"
+    },
+    {
+      "idx": 122,
+      "char": "陔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 123,
+      "char": "陛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 124,
+      "char": "陡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 125,
+      "char": "陫",
+      "pool": "archaic"
+    },
+    {
+      "idx": 126,
+      "char": "陯",
+      "pool": "archaic"
+    },
+    {
+      "idx": 127,
+      "char": "靝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 128,
+      "char": "靣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 129,
+      "char": "靥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 130,
+      "char": "靨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 131,
+      "char": "靫",
+      "pool": "archaic"
+    },
+    {
+      "idx": 132,
+      "char": "靭",
+      "pool": "archaic"
+    },
+    {
+      "idx": 133,
+      "char": "靯",
+      "pool": "archaic"
+    },
+    {
+      "idx": 134,
+      "char": "靱",
+      "pool": "archaic"
+    },
+    {
+      "idx": 135,
+      "char": "靳",
+      "pool": "archaic"
+    },
+    {
+      "idx": 136,
+      "char": "靵",
+      "pool": "archaic"
+    },
+    {
+      "idx": 137,
+      "char": "靷",
+      "pool": "archaic"
+    },
+    {
+      "idx": 138,
+      "char": "靹",
+      "pool": "archaic"
+    },
+    {
+      "idx": 139,
+      "char": "靻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 140,
+      "char": "靽",
+      "pool": "archaic"
+    },
+    {
+      "idx": 141,
+      "char": "靿",
+      "pool": "archaic"
+    },
+    {
+      "idx": 142,
+      "char": "韄",
+      "pool": "archaic"
+    },
+    {
+      "idx": 143,
+      "char": "韆",
+      "pool": "archaic"
+    },
+    {
+      "idx": 144,
+      "char": "韈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 145,
+      "char": "韊",
+      "pool": "archaic"
+    },
+    {
+      "idx": 146,
+      "char": "韌",
+      "pool": "archaic"
+    },
+    {
+      "idx": 147,
+      "char": "韎",
+      "pool": "archaic"
+    },
+    {
+      "idx": 148,
+      "char": "韐",
+      "pool": "archaic"
+    },
+    {
+      "idx": 149,
+      "char": "韒",
+      "pool": "archaic"
+    },
+    {
+      "idx": 150,
+      "char": "韔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 151,
+      "char": "韖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 152,
+      "char": "韘",
+      "pool": "archaic"
+    },
+    {
+      "idx": 153,
+      "char": "韚",
+      "pool": "archaic"
+    },
+    {
+      "idx": 154,
+      "char": "韜",
+      "pool": "archaic"
+    },
+    {
+      "idx": 155,
+      "char": "韞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 156,
+      "char": "韠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 157,
+      "char": "韢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 158,
+      "char": "韤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 159,
+      "char": "韭",
+      "pool": "archaic"
+    },
+    {
+      "idx": 160,
+      "char": "韨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 161,
+      "char": "韰",
+      "pool": "archaic"
+    },
+    {
+      "idx": 162,
+      "char": "韲",
+      "pool": "archaic"
+    },
+    {
+      "idx": 163,
+      "char": "韵",
+      "pool": "archaic"
+    },
+    {
+      "idx": 164,
+      "char": "韷",
+      "pool": "archaic"
+    },
+    {
+      "idx": 165,
+      "char": "韹",
+      "pool": "archaic"
+    },
+    {
+      "idx": 166,
+      "char": "韼",
+      "pool": "archaic"
+    },
+    {
+      "idx": 167,
+      "char": "韾",
+      "pool": "archaic"
+    },
+    {
+      "idx": 168,
+      "char": "頁",
+      "pool": "archaic"
+    },
+    {
+      "idx": 169,
+      "char": "鬗",
+      "pool": "archaic"
+    },
+    {
+      "idx": 170,
+      "char": "鬙",
+      "pool": "archaic"
+    },
+    {
+      "idx": 171,
+      "char": "鬛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 172,
+      "char": "鬝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 173,
+      "char": "鬟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 174,
+      "char": "鬡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 175,
+      "char": "鬣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 176,
+      "char": "鬦",
+      "pool": "archaic"
+    },
+    {
+      "idx": 177,
+      "char": "鬩",
+      "pool": "archaic"
+    },
+    {
+      "idx": 178,
+      "char": "鬫",
+      "pool": "archaic"
+    },
+    {
+      "idx": 179,
+      "char": "鬭",
+      "pool": "archaic"
+    },
+    {
+      "idx": 180,
+      "char": "鬯",
+      "pool": "archaic"
+    },
+    {
+      "idx": 181,
+      "char": "鬲",
+      "pool": "archaic"
+    },
+    {
+      "idx": 182,
+      "char": "鸇",
+      "pool": "archaic"
+    },
+    {
+      "idx": 183,
+      "char": "鸉",
+      "pool": "archaic"
+    },
+    {
+      "idx": 184,
+      "char": "鸋",
+      "pool": "archaic"
+    },
+    {
+      "idx": 185,
+      "char": "鸍",
+      "pool": "archaic"
+    },
+    {
+      "idx": 186,
+      "char": "鸏",
+      "pool": "archaic"
+    },
+    {
+      "idx": 187,
+      "char": "鸑",
+      "pool": "archaic"
+    },
+    {
+      "idx": 188,
+      "char": "鸓",
+      "pool": "archaic"
+    },
+    {
+      "idx": 189,
+      "char": "鸕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 190,
+      "char": "鸗",
+      "pool": "archaic"
+    },
+    {
+      "idx": 191,
+      "char": "鸙",
+      "pool": "archaic"
+    },
+    {
+      "idx": 192,
+      "char": "鸛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 193,
+      "char": "鸝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 194,
+      "char": "鸤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 195,
+      "char": "鼎",
+      "pool": "archaic"
+    },
+    {
+      "idx": 196,
+      "char": "鼐",
+      "pool": "archaic"
+    },
+    {
+      "idx": 197,
+      "char": "鼒",
+      "pool": "archaic"
+    },
+    {
+      "idx": 198,
+      "char": "鼕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 199,
+      "char": "鼗",
+      "pool": "archaic"
+    },
+    {
+      "idx": 200,
+      "char": "鼙",
+      "pool": "archaic"
+    },
+    {
+      "idx": 201,
+      "char": "鼛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 202,
+      "char": "鼝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 203,
+      "char": "鼟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 204,
+      "char": "鼢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 205,
+      "char": "鼤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 206,
+      "char": "鼦",
+      "pool": "archaic"
+    },
+    {
+      "idx": 207,
+      "char": "鼨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 208,
+      "char": "鼪",
+      "pool": "archaic"
+    },
+    {
+      "idx": 209,
+      "char": "龞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 210,
+      "char": "龡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 211,
+      "char": "龣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 212,
+      "char": "龥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 213,
+      "char": "凪",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 214,
+      "char": "辻",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 215,
+      "char": "桜",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 216,
+      "char": "枠",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 217,
+      "char": "塀",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 218,
+      "char": "畑",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 219,
+      "char": "鰹",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 220,
+      "char": "鯵",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 221,
+      "char": "鮭",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 222,
+      "char": "鯖",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 223,
+      "char": "鯨",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 224,
+      "char": "鷹",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 225,
+      "char": "駅",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 226,
+      "char": "覚",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 227,
+      "char": "関",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 228,
+      "char": "帰",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 229,
+      "char": "狭",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 230,
+      "char": "経",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 231,
+      "char": "暁",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 232,
+      "char": "県",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 233,
+      "char": "検",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 234,
+      "char": "献",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 235,
+      "char": "広",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 236,
+      "char": "黒",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 237,
+      "char": "斎",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 238,
+      "char": "済",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 239,
+      "char": "残",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 240,
+      "char": "児",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 241,
+      "char": "実",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 242,
+      "char": "釈",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 243,
+      "char": "収",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 244,
+      "char": "従",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 245,
+      "char": "縦",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 246,
+      "char": "条",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 247,
+      "char": "状",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 248,
+      "char": "嬢",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 249,
+      "char": "浄",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 250,
+      "char": "醸",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 251,
+      "char": "慎",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 252,
+      "char": "図",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 253,
+      "char": "数",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 254,
+      "char": "瀬",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 255,
+      "char": "静",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 256,
+      "char": "摂",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 257,
+      "char": "説",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 258,
+      "char": "戦",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 259,
+      "char": "潜",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 260,
+      "char": "禅",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 261,
+      "char": "壮",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 262,
+      "char": "争",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 263,
+      "char": "総",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 264,
+      "char": "臓",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 265,
+      "char": "帯",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 266,
+      "char": "択",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 267,
+      "char": "単",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 268,
+      "char": "弾",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 269,
+      "char": "遅",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 270,
+      "char": "鋳",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 271,
+      "char": "聴",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 272,
+      "char": "転",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 273,
+      "char": "点",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 274,
+      "char": "盗",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 275,
+      "char": "当",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 276,
+      "char": "読",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 277,
+      "char": "縄",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 278,
+      "char": "脳",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 279,
+      "char": "廃",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 280,
+      "char": "売",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 281,
+      "char": "髪",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 282,
+      "char": "晩",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 283,
+      "char": "辺",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 284,
+      "char": "弁",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 285,
+      "char": "宝",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 286,
+      "char": "砲",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 287,
+      "char": "毎",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 288,
+      "char": "満",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 289,
+      "char": "薬",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 290,
+      "char": "与",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 291,
+      "char": "揺",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 292,
+      "char": "覧",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 293,
+      "char": "励",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 294,
+      "char": "霊",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 295,
+      "char": "恋",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 296,
+      "char": "労",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 297,
+      "char": "録",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 298,
+      "char": "逍",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 299,
+      "char": "礴",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 300,
+      "char": "旖",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 301,
+      "char": "氤",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 302,
+      "char": "蹉",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 303,
+      "char": "徬",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 304,
+      "char": "躊",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 305,
+      "char": "玲",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 306,
+      "char": "剔",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 307,
+      "char": "璨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 308,
+      "char": "婉",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 309,
+      "char": "娜",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 310,
+      "char": "灑",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 311,
+      "char": "雋",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 312,
+      "char": "邃",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 313,
+      "char": "寂",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 314,
+      "char": "曠",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 315,
+      "char": "慨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 316,
+      "char": "暢",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 317,
+      "char": "漓",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 318,
+      "char": "郁",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 319,
+      "char": "廓",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 320,
+      "char": "縹",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 321,
+      "char": "皎",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 322,
+      "char": "瑩",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 323,
+      "char": "朔",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 324,
+      "char": "暝",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 325,
+      "char": "靄",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 326,
+      "char": "霏",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 327,
+      "char": "霢",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 328,
+      "char": "滂",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 329,
+      "char": "淅",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 330,
+      "char": "潺",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 331,
+      "char": "漣",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 332,
+      "char": "瀲",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 333,
+      "char": "澎",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 334,
+      "char": "洶",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 335,
+      "char": "漩",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 336,
+      "char": "滄",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 337,
+      "char": "泓",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 338,
+      "char": "赭",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 339,
+      "char": "黛",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 340,
+      "char": "縞",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 341,
+      "char": "瑤",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 342,
+      "char": "雕",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 343,
+      "char": "棟",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 344,
+      "char": "檐",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 345,
+      "char": "廊",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 346,
+      "char": "檣",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 347,
+      "char": "櫓",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 348,
+      "char": "碇",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 349,
+      "char": "鯤",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 350,
+      "char": "鴻",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 351,
+      "char": "鴛",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 352,
+      "char": "鶺",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 353,
+      "char": "唳",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 354,
+      "char": "蟬",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 355,
+      "char": "蛙",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 356,
+      "char": "蛛",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 357,
+      "char": "蝸",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 358,
+      "char": "蟻",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 359,
+      "char": "峨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 360,
+      "char": "嶸",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 361,
+      "char": "嶇",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 362,
+      "char": "蜒",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 363,
+      "char": "迴",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 364,
+      "char": "靆",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 365,
+      "char": "癘",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 366,
+      "char": "蕪",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 367,
+      "char": "鬱",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 368,
+      "char": "蕤",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 369,
+      "char": "芬",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 370,
+      "char": "逅",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 371,
+      "char": "綣",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 372,
+      "char": "眷",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 373,
+      "char": "輾",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 374,
+      "char": "寤",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 375,
+      "char": "悵",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 376,
+      "char": "唏",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 377,
+      "char": "喟",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 378,
+      "char": "慟",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 379,
+      "char": "咽",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 380,
+      "char": "顰",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 381,
+      "char": "眸",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 382,
+      "char": "欄",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 383,
+      "char": "逡",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 384,
+      "char": "躅",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 385,
+      "char": "邐",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 386,
+      "char": "徉",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 387,
+      "char": "棲",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 388,
+      "char": "耕",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 389,
+      "char": "泛",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 390,
+      "char": "篆",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 391,
+      "char": "墨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 392,
+      "char": "箋",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 393,
+      "char": "緞",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 394,
+      "char": "羅",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 395,
+      "char": "綢",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 396,
+      "char": "裙",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 397,
+      "char": "釵",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 398,
+      "char": "釧",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 399,
+      "char": "玦",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 400,
+      "char": "一",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 401,
+      "char": "乙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 402,
+      "char": "丁",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 403,
+      "char": "七",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 404,
+      "char": "九",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 405,
+      "char": "了",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 406,
+      "char": "二",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 407,
+      "char": "人",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 408,
+      "char": "入",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 409,
+      "char": "八",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 410,
+      "char": "刀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 411,
+      "char": "力",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 412,
+      "char": "十",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 413,
+      "char": "又",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 414,
+      "char": "三",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 415,
+      "char": "上",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 416,
+      "char": "下",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 417,
+      "char": "丈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 418,
+      "char": "口",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 419,
+      "char": "土",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 420,
+      "char": "士",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 421,
+      "char": "夕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 422,
+      "char": "大",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 423,
+      "char": "女",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 424,
+      "char": "子",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 425,
+      "char": "小",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 426,
+      "char": "山",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 427,
+      "char": "川",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 428,
+      "char": "工",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 429,
+      "char": "己",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 430,
+      "char": "已",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 431,
+      "char": "巾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 432,
+      "char": "干",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 433,
+      "char": "弓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 434,
+      "char": "才",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 435,
+      "char": "不",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 436,
+      "char": "中",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 437,
+      "char": "丹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 438,
+      "char": "之",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 439,
+      "char": "五",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 440,
+      "char": "井",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 441,
+      "char": "元",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 442,
+      "char": "允",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 443,
+      "char": "公",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 444,
+      "char": "六",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 445,
+      "char": "內",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 446,
+      "char": "友",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 447,
+      "char": "反",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 448,
+      "char": "天",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 449,
+      "char": "太",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 450,
+      "char": "夫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 451,
+      "char": "少",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 452,
+      "char": "尺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 453,
+      "char": "引",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 454,
+      "char": "心",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 455,
+      "char": "戈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 456,
+      "char": "戶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 457,
+      "char": "手",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 458,
+      "char": "支",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 459,
+      "char": "文",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 460,
+      "char": "斗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 461,
+      "char": "斤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 462,
+      "char": "方",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 463,
+      "char": "日",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 464,
+      "char": "曰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 465,
+      "char": "月",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 466,
+      "char": "木",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 467,
+      "char": "欠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 468,
+      "char": "止",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 469,
+      "char": "比",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 470,
+      "char": "毛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 471,
+      "char": "氏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 472,
+      "char": "水",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 473,
+      "char": "火",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 474,
+      "char": "爪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 475,
+      "char": "父",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 476,
+      "char": "片",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 477,
+      "char": "牙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 478,
+      "char": "牛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 479,
+      "char": "犬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 480,
+      "char": "王",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 481,
+      "char": "互",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 482,
+      "char": "予",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 483,
+      "char": "云",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 484,
+      "char": "切",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 485,
+      "char": "化",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 486,
+      "char": "午",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 487,
+      "char": "升",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 488,
+      "char": "半",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 489,
+      "char": "古",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 490,
+      "char": "句",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 491,
+      "char": "只",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 492,
+      "char": "叫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 493,
+      "char": "可",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 494,
+      "char": "台",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 495,
+      "char": "史",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 496,
+      "char": "右",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 497,
+      "char": "司",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 498,
+      "char": "四",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 499,
+      "char": "外",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 500,
+      "char": "失",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 501,
+      "char": "央",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 502,
+      "char": "孕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 503,
+      "char": "字",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 504,
+      "char": "安",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 505,
+      "char": "宅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 506,
+      "char": "宇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 507,
+      "char": "守",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 508,
+      "char": "存",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 509,
+      "char": "季",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 510,
+      "char": "寺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 511,
+      "char": "尖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 512,
+      "char": "年",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 513,
+      "char": "式",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 514,
+      "char": "忙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 515,
+      "char": "成",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 516,
+      "char": "扣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 517,
+      "char": "托",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 518,
+      "char": "收",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 519,
+      "char": "旨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 520,
+      "char": "早",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 521,
+      "char": "旬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 522,
+      "char": "曲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 523,
+      "char": "更",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 524,
+      "char": "書",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 525,
+      "char": "未",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 526,
+      "char": "末",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 527,
+      "char": "本",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 528,
+      "char": "札",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 529,
+      "char": "正",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 530,
+      "char": "母",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 531,
+      "char": "民",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 532,
+      "char": "永",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 533,
+      "char": "求",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 534,
+      "char": "玄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 535,
+      "char": "玉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 536,
+      "char": "甘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 537,
+      "char": "生",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 538,
+      "char": "田",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 539,
+      "char": "由",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 540,
+      "char": "甲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 541,
+      "char": "申",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 542,
+      "char": "白",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 543,
+      "char": "皮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 544,
+      "char": "皿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 545,
+      "char": "目",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 546,
+      "char": "矛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 547,
+      "char": "矢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 548,
+      "char": "石",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 549,
+      "char": "示",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 550,
+      "char": "禾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 551,
+      "char": "穴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 552,
+      "char": "立",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 553,
+      "char": "竹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 554,
+      "char": "米",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 555,
+      "char": "糸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 556,
+      "char": "羊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 557,
+      "char": "羽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 558,
+      "char": "老",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 559,
+      "char": "而",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 560,
+      "char": "耳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 561,
+      "char": "肉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 562,
+      "char": "臣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 563,
+      "char": "自",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 564,
+      "char": "至",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 565,
+      "char": "舌",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 566,
+      "char": "舟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 567,
+      "char": "色",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 568,
+      "char": "血",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 569,
+      "char": "行",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 570,
+      "char": "衣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 571,
+      "char": "西",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 572,
+      "char": "交",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 573,
+      "char": "件",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 574,
+      "char": "企",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 575,
+      "char": "光",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 576,
+      "char": "全",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 577,
+      "char": "共",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 578,
+      "char": "冰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 579,
+      "char": "列",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 580,
+      "char": "刑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 581,
+      "char": "划",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 582,
+      "char": "合",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 583,
+      "char": "吉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 584,
+      "char": "同",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 585,
+      "char": "名",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 586,
+      "char": "后",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 587,
+      "char": "向",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 588,
+      "char": "回",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 589,
+      "char": "在",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 590,
+      "char": "因",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 591,
+      "char": "地",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 592,
+      "char": "多",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 593,
+      "char": "她",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 594,
+      "char": "好",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 595,
+      "char": "如",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 596,
+      "char": "州",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 597,
+      "char": "帆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 598,
+      "char": "旭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 599,
+      "char": "有",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 600,
+      "char": "朱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 601,
+      "char": "朵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 602,
+      "char": "次",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 603,
+      "char": "池",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 604,
+      "char": "汗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 605,
+      "char": "污",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 606,
+      "char": "江",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 607,
+      "char": "百",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 608,
+      "char": "各",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 609,
+      "char": "吃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 610,
+      "char": "嗎",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 611,
+      "char": "呢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 612,
+      "char": "吧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 613,
+      "char": "呀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 614,
+      "char": "啊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 615,
+      "char": "哦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 616,
+      "char": "喔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 617,
+      "char": "哈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 618,
+      "char": "嘿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 619,
+      "char": "嘻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 620,
+      "char": "哼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 621,
+      "char": "唉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 622,
+      "char": "休",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 623,
+      "char": "伏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 624,
+      "char": "伸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 625,
+      "char": "似",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 626,
+      "char": "位",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 627,
+      "char": "低",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 628,
+      "char": "住",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 629,
+      "char": "佑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 630,
+      "char": "佔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 631,
+      "char": "何",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 632,
+      "char": "作",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 633,
+      "char": "你",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 634,
+      "char": "來",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 635,
+      "char": "兵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 636,
+      "char": "冷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 637,
+      "char": "初",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 638,
+      "char": "利",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 639,
+      "char": "別",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 640,
+      "char": "判",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 641,
+      "char": "助",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 642,
+      "char": "努",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 643,
+      "char": "劫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 644,
+      "char": "君",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 645,
+      "char": "吞",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 646,
+      "char": "吟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 647,
+      "char": "否",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 648,
+      "char": "含",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 649,
+      "char": "吸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 650,
+      "char": "吹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 651,
+      "char": "呈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 652,
+      "char": "告",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 653,
+      "char": "味",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 654,
+      "char": "命",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 655,
+      "char": "和",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 656,
+      "char": "固",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 657,
+      "char": "圖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 658,
+      "char": "址",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 659,
+      "char": "均",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 660,
+      "char": "坐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 661,
+      "char": "坑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 662,
+      "char": "坊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 663,
+      "char": "壯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 664,
+      "char": "夾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 665,
+      "char": "妨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 666,
+      "char": "妥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 667,
+      "char": "妙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 668,
+      "char": "妖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 669,
+      "char": "妻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 670,
+      "char": "始",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 671,
+      "char": "姐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 672,
+      "char": "姓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 673,
+      "char": "委",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 674,
+      "char": "孤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 675,
+      "char": "學",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 676,
+      "char": "完",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 677,
+      "char": "宏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 678,
+      "char": "宗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 679,
+      "char": "官",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 680,
+      "char": "定",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 681,
+      "char": "宜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 682,
+      "char": "寶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 683,
+      "char": "實",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 684,
+      "char": "對",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 685,
+      "char": "尾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 686,
+      "char": "局",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 687,
+      "char": "居",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 688,
+      "char": "屈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 689,
+      "char": "崗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 690,
+      "char": "島",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 691,
+      "char": "岩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 692,
+      "char": "岸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 693,
+      "char": "嶺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 694,
+      "char": "峰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 695,
+      "char": "岳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 696,
+      "char": "崖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 697,
+      "char": "巒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 698,
+      "char": "峽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 699,
+      "char": "巡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 700,
+      "char": "巧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 701,
+      "char": "巨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 702,
+      "char": "巫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 703,
+      "char": "差",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 704,
+      "char": "布",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 705,
+      "char": "希",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 706,
+      "char": "帖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 707,
+      "char": "帕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 708,
+      "char": "帝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 709,
+      "char": "師",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 710,
+      "char": "席",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 711,
+      "char": "帳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 712,
+      "char": "常",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 713,
+      "char": "帽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 714,
+      "char": "幕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 715,
+      "char": "平",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 716,
+      "char": "幸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 717,
+      "char": "幻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 718,
+      "char": "幽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 719,
+      "char": "廣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 720,
+      "char": "延",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 721,
+      "char": "建",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 722,
+      "char": "弄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 723,
+      "char": "弟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 724,
+      "char": "張",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 725,
+      "char": "弦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 726,
+      "char": "弱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 727,
+      "char": "彈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 728,
+      "char": "強",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 729,
+      "char": "歸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 730,
+      "char": "當",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 731,
+      "char": "錄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 732,
+      "char": "影",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 733,
+      "char": "徑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 734,
+      "char": "彼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 735,
+      "char": "往",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 736,
+      "char": "待",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 737,
+      "char": "很",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 738,
+      "char": "律",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 739,
+      "char": "後",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 740,
+      "char": "徒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 741,
+      "char": "得",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 742,
+      "char": "從",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 743,
+      "char": "微",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 744,
+      "char": "德",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 745,
+      "char": "必",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 746,
+      "char": "忍",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 747,
+      "char": "志",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 748,
+      "char": "忘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 749,
+      "char": "忠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 750,
+      "char": "快",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 751,
+      "char": "念",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 752,
+      "char": "忽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 753,
+      "char": "怎",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 754,
+      "char": "怒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 755,
+      "char": "怕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 756,
+      "char": "思",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 757,
+      "char": "急",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 758,
+      "char": "怨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 759,
+      "char": "怪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 760,
+      "char": "恆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 761,
+      "char": "恐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 762,
+      "char": "恢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 763,
+      "char": "復",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 764,
+      "char": "恥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 765,
+      "char": "恨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 766,
+      "char": "恩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 767,
+      "char": "悄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 768,
+      "char": "悅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 769,
+      "char": "悉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 770,
+      "char": "悔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 771,
+      "char": "悟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 772,
+      "char": "悠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 773,
+      "char": "患",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 774,
+      "char": "您",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 775,
+      "char": "惡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 776,
+      "char": "悲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 777,
+      "char": "悶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 778,
+      "char": "情",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 779,
+      "char": "驚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 780,
+      "char": "惑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 781,
+      "char": "惜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 782,
+      "char": "惠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 783,
+      "char": "惰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 784,
+      "char": "惱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 785,
+      "char": "想",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 786,
+      "char": "意",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 787,
+      "char": "愛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 788,
+      "char": "感",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 789,
+      "char": "慈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 790,
+      "char": "態",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 791,
+      "char": "慢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 792,
+      "char": "慣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 793,
+      "char": "慧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 794,
+      "char": "慮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 795,
+      "char": "慰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 796,
+      "char": "慶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 797,
+      "char": "憂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 798,
+      "char": "憐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 799,
+      "char": "憑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 800,
+      "char": "懂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 801,
+      "char": "應",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 802,
+      "char": "懶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 803,
+      "char": "懷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 804,
+      "char": "懸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 805,
+      "char": "懼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 806,
+      "char": "戀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 807,
+      "char": "我",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 808,
+      "char": "或",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 809,
+      "char": "戰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 810,
+      "char": "截",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 811,
+      "char": "戲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 812,
+      "char": "房",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 813,
+      "char": "所",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 814,
+      "char": "扇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 815,
+      "char": "打",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 816,
+      "char": "批",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 817,
+      "char": "找",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 818,
+      "char": "承",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 819,
+      "char": "把",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 820,
+      "char": "抑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 821,
+      "char": "抓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 822,
+      "char": "投",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 823,
+      "char": "折",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 824,
+      "char": "拔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 825,
+      "char": "拖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 826,
+      "char": "招",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 827,
+      "char": "拜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 828,
+      "char": "括",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 829,
+      "char": "拾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 830,
+      "char": "持",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 831,
+      "char": "指",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 832,
+      "char": "按",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 833,
+      "char": "挑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 834,
+      "char": "挖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 835,
+      "char": "挺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 836,
+      "char": "捐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 837,
+      "char": "捕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 838,
+      "char": "捧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 839,
+      "char": "捨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 840,
+      "char": "捲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 841,
+      "char": "捷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 842,
+      "char": "排",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 843,
+      "char": "掛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 844,
+      "char": "採",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 845,
+      "char": "探",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 846,
+      "char": "接",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 847,
+      "char": "控",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 848,
+      "char": "推",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 849,
+      "char": "掩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 850,
+      "char": "提",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 851,
+      "char": "插",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 852,
+      "char": "換",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 853,
+      "char": "握",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 854,
+      "char": "援",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 855,
+      "char": "揚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 856,
+      "char": "搬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 857,
+      "char": "搭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 858,
+      "char": "搶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 859,
+      "char": "攜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 860,
+      "char": "播",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 861,
+      "char": "撐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 862,
+      "char": "擇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 863,
+      "char": "操",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 864,
+      "char": "擋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 865,
+      "char": "擔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 866,
+      "char": "擬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 867,
+      "char": "擠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 868,
+      "char": "擦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 869,
+      "char": "舉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 870,
+      "char": "擴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 871,
+      "char": "擺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 872,
+      "char": "擾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 873,
+      "char": "改",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 874,
+      "char": "攻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 875,
+      "char": "放",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 876,
+      "char": "政",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 877,
+      "char": "故",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 878,
+      "char": "效",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 879,
+      "char": "敏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 880,
+      "char": "救",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 881,
+      "char": "敗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 882,
+      "char": "教",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 883,
+      "char": "敢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 884,
+      "char": "散",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 885,
+      "char": "敬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 886,
+      "char": "數",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 887,
+      "char": "整",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 888,
+      "char": "料",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 889,
+      "char": "斜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 890,
+      "char": "斥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 891,
+      "char": "斬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 892,
+      "char": "斷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 893,
+      "char": "於",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 894,
+      "char": "旁",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 895,
+      "char": "旅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 896,
+      "char": "旋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 897,
+      "char": "族",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 898,
+      "char": "旗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 899,
+      "char": "既",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 900,
+      "char": "旦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 901,
+      "char": "明",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 902,
+      "char": "昏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 903,
+      "char": "易",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 904,
+      "char": "昔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 905,
+      "char": "星",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 906,
+      "char": "映",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 907,
+      "char": "春",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 908,
+      "char": "昨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 909,
+      "char": "昭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 910,
+      "char": "是",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 911,
+      "char": "時",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 912,
+      "char": "晉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 913,
+      "char": "晚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 914,
+      "char": "晨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 915,
+      "char": "普",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 916,
+      "char": "景",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 917,
+      "char": "晴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 918,
+      "char": "晶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 919,
+      "char": "智",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 920,
+      "char": "暖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 921,
+      "char": "暗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 922,
+      "char": "暫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 923,
+      "char": "暮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 924,
+      "char": "暴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 925,
+      "char": "曆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 926,
+      "char": "曉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 927,
+      "char": "曙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 928,
+      "char": "曾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 929,
+      "char": "替",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 930,
+      "char": "最",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 931,
+      "char": "會",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 932,
+      "char": "朋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 933,
+      "char": "服",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 934,
+      "char": "望",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 935,
+      "char": "朝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 936,
+      "char": "期",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 937,
+      "char": "材",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 938,
+      "char": "村",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 939,
+      "char": "束",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 940,
+      "char": "杯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 941,
+      "char": "東",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 942,
+      "char": "松",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 943,
+      "char": "板",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 944,
+      "char": "林",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 945,
+      "char": "果",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 946,
+      "char": "枝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 947,
+      "char": "架",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 948,
+      "char": "柏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 949,
+      "char": "某",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 950,
+      "char": "染",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 951,
+      "char": "柔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 952,
+      "char": "查",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 953,
+      "char": "柴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 954,
+      "char": "柱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 955,
+      "char": "柳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 956,
+      "char": "校",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 957,
+      "char": "株",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 958,
+      "char": "核",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 959,
+      "char": "根",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 960,
+      "char": "格",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 961,
+      "char": "桃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 962,
+      "char": "案",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 963,
+      "char": "桌",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 964,
+      "char": "桑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 965,
+      "char": "梅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 966,
+      "char": "條",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 967,
+      "char": "梨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 968,
+      "char": "棄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 969,
+      "char": "森",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 970,
+      "char": "植",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 971,
+      "char": "椅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 972,
+      "char": "樓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 973,
+      "char": "樂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 974,
+      "char": "模",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 975,
+      "char": "樣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 976,
+      "char": "樹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 977,
+      "char": "橋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 978,
+      "char": "機",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 979,
+      "char": "橡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 980,
+      "char": "權",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 981,
+      "char": "欣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 982,
+      "char": "欲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 983,
+      "char": "歐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 984,
+      "char": "款",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 985,
+      "char": "歇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 986,
+      "char": "歌",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 987,
+      "char": "此",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 988,
+      "char": "步",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 989,
+      "char": "武",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 990,
+      "char": "歲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 991,
+      "char": "死",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 992,
+      "char": "殘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 993,
+      "char": "段",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 994,
+      "char": "殺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 995,
+      "char": "毅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 996,
+      "char": "每",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 997,
+      "char": "毒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 998,
+      "char": "毫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 999,
+      "char": "氣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1000,
+      "char": "決",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1001,
+      "char": "沉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1002,
+      "char": "沒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1003,
+      "char": "沖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1004,
+      "char": "沙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1005,
+      "char": "河",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1006,
+      "char": "油",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1007,
+      "char": "治",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1008,
+      "char": "沿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1009,
+      "char": "泉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1010,
+      "char": "法",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1011,
+      "char": "泡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1012,
+      "char": "波",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1013,
+      "char": "注",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1014,
+      "char": "淚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1015,
+      "char": "泰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1016,
+      "char": "泳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1017,
+      "char": "洋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1018,
+      "char": "洗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1019,
+      "char": "洛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1020,
+      "char": "流",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1021,
+      "char": "淺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1022,
+      "char": "海",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1023,
+      "char": "浮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1024,
+      "char": "浴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1025,
+      "char": "酒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1026,
+      "char": "消",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1027,
+      "char": "涉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1028,
+      "char": "湧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1029,
+      "char": "涵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1030,
+      "char": "涼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1031,
+      "char": "液",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1032,
+      "char": "清",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1033,
+      "char": "淵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1034,
+      "char": "減",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1035,
+      "char": "渡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1036,
+      "char": "溫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1037,
+      "char": "港",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1038,
+      "char": "湖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1039,
+      "char": "湯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1040,
+      "char": "源",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1041,
+      "char": "準",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1042,
+      "char": "溜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1043,
+      "char": "溝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1044,
+      "char": "溪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1045,
+      "char": "溶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1046,
+      "char": "滾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1047,
+      "char": "滿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1048,
+      "char": "漁",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1049,
+      "char": "漂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1050,
+      "char": "漆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1051,
+      "char": "演",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1052,
+      "char": "漠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1053,
+      "char": "漫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1054,
+      "char": "漲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1055,
+      "char": "潮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1056,
+      "char": "澈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1057,
+      "char": "澄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1058,
+      "char": "激",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1059,
+      "char": "濃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1060,
+      "char": "濟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1061,
+      "char": "濕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1062,
+      "char": "灣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1063,
+      "char": "灰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1064,
+      "char": "災",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1065,
+      "char": "炎",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1066,
+      "char": "炭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1067,
+      "char": "烈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1068,
+      "char": "烹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1069,
+      "char": "無",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1070,
+      "char": "然",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1071,
+      "char": "煙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1072,
+      "char": "照",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1073,
+      "char": "煩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1074,
+      "char": "煮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1075,
+      "char": "熊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1076,
+      "char": "熟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1077,
+      "char": "熱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1078,
+      "char": "燃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1079,
+      "char": "燈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1080,
+      "char": "燕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1081,
+      "char": "營",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1082,
+      "char": "燥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1083,
+      "char": "爆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1084,
+      "char": "爐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1085,
+      "char": "爬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1086,
+      "char": "爺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1087,
+      "char": "版",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1088,
+      "char": "牧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1089,
+      "char": "物",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1090,
+      "char": "特",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1091,
+      "char": "犯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1092,
+      "char": "狀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1093,
+      "char": "狂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1094,
+      "char": "狐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1095,
+      "char": "狗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1096,
+      "char": "狠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1097,
+      "char": "獨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1098,
+      "char": "狼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1099,
+      "char": "猛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1100,
+      "char": "猜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1101,
+      "char": "貓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1102,
+      "char": "獻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1103,
+      "char": "率",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1104,
+      "char": "玩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1105,
+      "char": "珍",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1106,
+      "char": "珠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1107,
+      "char": "班",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1108,
+      "char": "現",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1109,
+      "char": "球",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1110,
+      "char": "理",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1111,
+      "char": "琴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1112,
+      "char": "環",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1113,
+      "char": "璧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1114,
+      "char": "瓜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1115,
+      "char": "瓣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1116,
+      "char": "甜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1117,
+      "char": "產",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1118,
+      "char": "用",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1119,
+      "char": "電",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1120,
+      "char": "男",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1121,
+      "char": "界",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1122,
+      "char": "留",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1123,
+      "char": "畢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1124,
+      "char": "略",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1125,
+      "char": "番",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1126,
+      "char": "異",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1127,
+      "char": "畫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1128,
+      "char": "疆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1129,
+      "char": "的",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1130,
+      "char": "皆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1131,
+      "char": "皇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1132,
+      "char": "皺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1133,
+      "char": "盈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1134,
+      "char": "益",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1135,
+      "char": "盒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1136,
+      "char": "盛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1137,
+      "char": "盤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1138,
+      "char": "盟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1139,
+      "char": "盡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1140,
+      "char": "監",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1141,
+      "char": "直",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1142,
+      "char": "相",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1143,
+      "char": "盼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1144,
+      "char": "盾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1145,
+      "char": "省",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1146,
+      "char": "眉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1147,
+      "char": "看",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1148,
+      "char": "真",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1149,
+      "char": "眠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1150,
+      "char": "眼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1151,
+      "char": "眾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1152,
+      "char": "睛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1153,
+      "char": "睡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1154,
+      "char": "督",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1155,
+      "char": "瞞",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1156,
+      "char": "瞧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1157,
+      "char": "知",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1158,
+      "char": "短",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1159,
+      "char": "砂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1160,
+      "char": "研",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1161,
+      "char": "破",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1162,
+      "char": "硬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1163,
+      "char": "碎",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1164,
+      "char": "碑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1165,
+      "char": "碧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1166,
+      "char": "碩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1167,
+      "char": "確",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1168,
+      "char": "碼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1169,
+      "char": "磁",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1170,
+      "char": "磨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1171,
+      "char": "禮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1172,
+      "char": "社",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1173,
+      "char": "祈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1174,
+      "char": "祝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1175,
+      "char": "神",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1176,
+      "char": "票",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1177,
+      "char": "禁",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1178,
+      "char": "福",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1179,
+      "char": "禍",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1180,
+      "char": "私",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1181,
+      "char": "秋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1182,
+      "char": "科",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1183,
+      "char": "秒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1184,
+      "char": "秘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1185,
+      "char": "租",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1186,
+      "char": "移",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1187,
+      "char": "程",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1188,
+      "char": "稅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1189,
+      "char": "穩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1190,
+      "char": "空",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1191,
+      "char": "穿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1192,
+      "char": "突",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1193,
+      "char": "窗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1194,
+      "char": "窮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1195,
+      "char": "窺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1196,
+      "char": "站",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1197,
+      "char": "章",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1198,
+      "char": "童",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1199,
+      "char": "端",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1200,
+      "char": "笑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1201,
+      "char": "笛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1202,
+      "char": "符",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1203,
+      "char": "第",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1204,
+      "char": "筆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1205,
+      "char": "等",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1206,
+      "char": "策",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1207,
+      "char": "答",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1208,
+      "char": "算",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1209,
+      "char": "管",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1210,
+      "char": "箭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1211,
+      "char": "節",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1212,
+      "char": "篇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1213,
+      "char": "範",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1214,
+      "char": "築",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1215,
+      "char": "簡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1216,
+      "char": "簽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1217,
+      "char": "類",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1218,
+      "char": "粉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1219,
+      "char": "粒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1220,
+      "char": "粗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1221,
+      "char": "精",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1222,
+      "char": "糖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1223,
+      "char": "糕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1224,
+      "char": "系",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1225,
+      "char": "紀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1226,
+      "char": "約",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1227,
+      "char": "紅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1228,
+      "char": "紋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1229,
+      "char": "納",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1230,
+      "char": "純",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1231,
+      "char": "紙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1232,
+      "char": "級",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1233,
+      "char": "紛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1234,
+      "char": "素",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1235,
+      "char": "索",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1236,
+      "char": "紫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1237,
+      "char": "累",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1238,
+      "char": "細",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1239,
+      "char": "終",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1240,
+      "char": "組",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1241,
+      "char": "結",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1242,
+      "char": "絕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1243,
+      "char": "絡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1244,
+      "char": "給",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1245,
+      "char": "統",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1246,
+      "char": "絲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1247,
+      "char": "經",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1248,
+      "char": "綠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1249,
+      "char": "網",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1250,
+      "char": "綿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1251,
+      "char": "緊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1252,
+      "char": "線",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1253,
+      "char": "總",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1254,
+      "char": "繁",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1255,
+      "char": "織",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1256,
+      "char": "繪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1257,
+      "char": "繩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1258,
+      "char": "續",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1259,
+      "char": "缺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1260,
+      "char": "置",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1261,
+      "char": "署",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1262,
+      "char": "罰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1263,
+      "char": "美",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1264,
+      "char": "群",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1265,
+      "char": "義",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1266,
+      "char": "習",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1267,
+      "char": "翻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1268,
+      "char": "考",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1269,
+      "char": "者",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1270,
+      "char": "耐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1271,
+      "char": "聊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1272,
+      "char": "聯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1273,
+      "char": "聰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1274,
+      "char": "聲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1275,
+      "char": "職",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1276,
+      "char": "聽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1277,
+      "char": "肥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1278,
+      "char": "肩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1279,
+      "char": "肯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1280,
+      "char": "育",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1281,
+      "char": "背",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1282,
+      "char": "胃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1283,
+      "char": "胸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1284,
+      "char": "能",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1285,
+      "char": "脈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1286,
+      "char": "脆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1287,
+      "char": "脫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1288,
+      "char": "腦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1289,
+      "char": "腳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1290,
+      "char": "臉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1291,
+      "char": "膽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1292,
+      "char": "臭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1293,
+      "char": "致",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1294,
+      "char": "與",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1295,
+      "char": "興",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1296,
+      "char": "舊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1297,
+      "char": "舍",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1298,
+      "char": "舒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1299,
+      "char": "舞",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1300,
+      "char": "航",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1301,
+      "char": "般",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1302,
+      "char": "船",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1303,
+      "char": "良",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1304,
+      "char": "花",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1305,
+      "char": "芳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1306,
+      "char": "芽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1307,
+      "char": "苗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1308,
+      "char": "若",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1309,
+      "char": "苦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1310,
+      "char": "英",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1311,
+      "char": "茅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1312,
+      "char": "草",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1313,
+      "char": "荒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1314,
+      "char": "茶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1315,
+      "char": "荷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1316,
+      "char": "菊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1317,
+      "char": "菜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1318,
+      "char": "落",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1319,
+      "char": "葉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1320,
+      "char": "著",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1321,
+      "char": "葛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1322,
+      "char": "萬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1323,
+      "char": "藍",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1324,
+      "char": "藏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1325,
+      "char": "藥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1326,
+      "char": "藻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1327,
+      "char": "蘭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1328,
+      "char": "處",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1329,
+      "char": "虛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1330,
+      "char": "號",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1331,
+      "char": "蟲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1332,
+      "char": "虹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1333,
+      "char": "蛇",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1334,
+      "char": "蛋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1335,
+      "char": "蝶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1336,
+      "char": "融",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1337,
+      "char": "術",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1338,
+      "char": "街",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1339,
+      "char": "衛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1340,
+      "char": "衡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1341,
+      "char": "表",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1342,
+      "char": "袋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1343,
+      "char": "被",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1344,
+      "char": "補",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1345,
+      "char": "裝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1346,
+      "char": "裏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1347,
+      "char": "製",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1348,
+      "char": "複",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1349,
+      "char": "要",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1350,
+      "char": "覆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1351,
+      "char": "見",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1352,
+      "char": "規",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1353,
+      "char": "視",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1354,
+      "char": "覺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1355,
+      "char": "覽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1356,
+      "char": "角",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1357,
+      "char": "解",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1358,
+      "char": "言",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1359,
+      "char": "訂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1360,
+      "char": "計",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1361,
+      "char": "訊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1362,
+      "char": "討",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1363,
+      "char": "訓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1364,
+      "char": "記",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1365,
+      "char": "訪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1366,
+      "char": "設",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1367,
+      "char": "許",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1368,
+      "char": "訴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1369,
+      "char": "診",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1370,
+      "char": "評",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1371,
+      "char": "詞",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1372,
+      "char": "詢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1373,
+      "char": "試",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1374,
+      "char": "詩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1375,
+      "char": "話",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1376,
+      "char": "該",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1377,
+      "char": "詳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1378,
+      "char": "認",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1379,
+      "char": "語",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1380,
+      "char": "誠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1381,
+      "char": "誤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1382,
+      "char": "說",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1383,
+      "char": "誰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1384,
+      "char": "調",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1385,
+      "char": "請",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1386,
+      "char": "諒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1387,
+      "char": "論",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1388,
+      "char": "諸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1389,
+      "char": "諾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1390,
+      "char": "謀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1391,
+      "char": "講",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1392,
+      "char": "謝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1393,
+      "char": "證",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1394,
+      "char": "識",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1395,
+      "char": "護",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1396,
+      "char": "讀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1397,
+      "char": "變",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1398,
+      "char": "讓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1399,
+      "char": "谷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1400,
+      "char": "豆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1401,
+      "char": "豈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1402,
+      "char": "豐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1403,
+      "char": "象",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1404,
+      "char": "豪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1405,
+      "char": "貝",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1406,
+      "char": "負",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1407,
+      "char": "財",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1408,
+      "char": "貧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1409,
+      "char": "貨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1410,
+      "char": "貪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1411,
+      "char": "責",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1412,
+      "char": "貴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1413,
+      "char": "買",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1414,
+      "char": "費",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1415,
+      "char": "貿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1416,
+      "char": "賀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1417,
+      "char": "資",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1418,
+      "char": "賺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1419,
+      "char": "賞",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1420,
+      "char": "賢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1421,
+      "char": "賣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1422,
+      "char": "質",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1423,
+      "char": "贏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1424,
+      "char": "赤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1425,
+      "char": "赫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1426,
+      "char": "走",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1427,
+      "char": "赴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1428,
+      "char": "起",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1429,
+      "char": "超",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1430,
+      "char": "越",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1431,
+      "char": "趣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1432,
+      "char": "足",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1433,
+      "char": "跑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1434,
+      "char": "距",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1435,
+      "char": "跟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1436,
+      "char": "路",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1437,
+      "char": "跳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1438,
+      "char": "踏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1439,
+      "char": "身",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1440,
+      "char": "車",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1441,
+      "char": "軌",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1442,
+      "char": "軒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1443,
+      "char": "軟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1444,
+      "char": "軸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1445,
+      "char": "較",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1446,
+      "char": "輕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1447,
+      "char": "載",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1448,
+      "char": "輪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1449,
+      "char": "輸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1450,
+      "char": "轉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1451,
+      "char": "辛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1452,
+      "char": "辦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1453,
+      "char": "辭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1454,
+      "char": "農",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1455,
+      "char": "近",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1456,
+      "char": "迎",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1457,
+      "char": "返",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1458,
+      "char": "這",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1459,
+      "char": "追",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1460,
+      "char": "退",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1461,
+      "char": "送",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1462,
+      "char": "逃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1463,
+      "char": "透",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1464,
+      "char": "逐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1465,
+      "char": "途",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1466,
+      "char": "逗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1467,
+      "char": "通",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1468,
+      "char": "逛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1469,
+      "char": "速",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1470,
+      "char": "造",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1471,
+      "char": "連",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1472,
+      "char": "週",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1473,
+      "char": "進",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1474,
+      "char": "遊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1475,
+      "char": "運",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1476,
+      "char": "過",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1477,
+      "char": "道",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1478,
+      "char": "達",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1479,
+      "char": "違",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1480,
+      "char": "遙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1481,
+      "char": "遠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1482,
+      "char": "適",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1483,
+      "char": "遲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1484,
+      "char": "遷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1485,
+      "char": "選",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1486,
+      "char": "遺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1487,
+      "char": "避",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1488,
+      "char": "還",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1489,
+      "char": "邊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1490,
+      "char": "邦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1491,
+      "char": "那",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1492,
+      "char": "邪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1493,
+      "char": "郵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1494,
+      "char": "都",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1495,
+      "char": "鄉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1496,
+      "char": "配",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1497,
+      "char": "酷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1498,
+      "char": "醒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1499,
+      "char": "酸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1500,
+      "char": "醉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1501,
+      "char": "醫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1502,
+      "char": "采",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1503,
+      "char": "釋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1504,
+      "char": "重",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1505,
+      "char": "野",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1506,
+      "char": "量",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1507,
+      "char": "金",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1508,
+      "char": "針",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1509,
+      "char": "釣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1510,
+      "char": "鈴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1511,
+      "char": "銀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1512,
+      "char": "銅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1513,
+      "char": "銘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1514,
+      "char": "錢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1515,
+      "char": "錦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1516,
+      "char": "錯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1517,
+      "char": "鍋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1518,
+      "char": "鍵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1519,
+      "char": "鎮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1520,
+      "char": "鏡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1521,
+      "char": "鐘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1522,
+      "char": "鐵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1523,
+      "char": "長",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1524,
+      "char": "門",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1525,
+      "char": "閃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1526,
+      "char": "閉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1527,
+      "char": "開",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1528,
+      "char": "閒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1529,
+      "char": "間",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1530,
+      "char": "關",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1531,
+      "char": "閣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1532,
+      "char": "防",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1533,
+      "char": "阻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1534,
+      "char": "附",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1535,
+      "char": "降",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1536,
+      "char": "限",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1537,
+      "char": "院",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1538,
+      "char": "除",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1539,
+      "char": "陪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1540,
+      "char": "陳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1541,
+      "char": "陸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1542,
+      "char": "陽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1543,
+      "char": "陰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1544,
+      "char": "隊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1545,
+      "char": "階",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1546,
+      "char": "際",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1547,
+      "char": "隱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1548,
+      "char": "雜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1549,
+      "char": "難",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1550,
+      "char": "雨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1551,
+      "char": "雪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1552,
+      "char": "雲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1553,
+      "char": "零",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1554,
+      "char": "雷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1555,
+      "char": "需",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1556,
+      "char": "震",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1557,
+      "char": "霜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1558,
+      "char": "霧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1559,
+      "char": "露",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1560,
+      "char": "靈",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1561,
+      "char": "青",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1562,
+      "char": "靜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1563,
+      "char": "非",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1564,
+      "char": "面",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1565,
+      "char": "音",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1566,
+      "char": "韻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1567,
+      "char": "響",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1568,
+      "char": "頂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1569,
+      "char": "順",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1570,
+      "char": "須",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1571,
+      "char": "頓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1572,
+      "char": "預",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1573,
+      "char": "領",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1574,
+      "char": "頭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1575,
+      "char": "題",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1576,
+      "char": "額",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1577,
+      "char": "顏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1578,
+      "char": "願",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1579,
+      "char": "顧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1580,
+      "char": "顯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1581,
+      "char": "風",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1582,
+      "char": "飄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1583,
+      "char": "飛",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1584,
+      "char": "食",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1585,
+      "char": "飯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1586,
+      "char": "飲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1587,
+      "char": "飽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1588,
+      "char": "飾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1589,
+      "char": "餅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1590,
+      "char": "養",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1591,
+      "char": "餘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1592,
+      "char": "館",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1593,
+      "char": "首",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1594,
+      "char": "香",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1595,
+      "char": "馬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1596,
+      "char": "馳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1597,
+      "char": "驅",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1598,
+      "char": "駐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1599,
+      "char": "駕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1600,
+      "char": "驗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1601,
+      "char": "骨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1602,
+      "char": "高",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1603,
+      "char": "鬼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1604,
+      "char": "魂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1605,
+      "char": "魔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1606,
+      "char": "魚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1607,
+      "char": "鮮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1608,
+      "char": "鳥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1609,
+      "char": "鳴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1610,
+      "char": "鳳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1611,
+      "char": "鴨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1612,
+      "char": "鶴",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1613,
+      "char": "鹽",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1614,
+      "char": "鹿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1615,
+      "char": "麗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1616,
+      "char": "麥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1617,
+      "char": "黃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1618,
+      "char": "黑",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1619,
+      "char": "默",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1620,
+      "char": "點",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1621,
+      "char": "黨",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1622,
+      "char": "鼓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1623,
+      "char": "鼠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1624,
+      "char": "齊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1625,
+      "char": "齒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1626,
+      "char": "龍",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1627,
+      "char": "龜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1628,
+      "char": "傲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1629,
+      "char": "辣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1630,
+      "char": "鹹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1631,
+      "char": "澀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1632,
+      "char": "淡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1633,
+      "char": "寬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1634,
+      "char": "窄",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1635,
+      "char": "深",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1636,
+      "char": "乾",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1637,
+      "char": "久",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1638,
+      "char": "假",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1639,
+      "char": "善",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1640,
+      "char": "醜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1641,
+      "char": "榮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1642,
+      "char": "辱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1643,
+      "char": "衰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1644,
+      "char": "聚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1645,
+      "char": "離",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1646,
+      "char": "喜",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1647,
+      "char": "哀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1648,
+      "char": "歡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1649,
+      "char": "夢",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1650,
+      "char": "霞",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1651,
+      "char": "霓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1652,
+      "char": "汐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1653,
+      "char": "浪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1654,
+      "char": "濤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1655,
+      "char": "澤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1656,
+      "char": "澗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1657,
+      "char": "岫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1658,
+      "char": "蓮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1659,
+      "char": "杏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1660,
+      "char": "李",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1661,
+      "char": "櫻",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1662,
+      "char": "楓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1663,
+      "char": "椿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1664,
+      "char": "桂",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1665,
+      "char": "桐",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1666,
+      "char": "藤",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1667,
+      "char": "苔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1668,
+      "char": "萱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1669,
+      "char": "蒲",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1670,
+      "char": "葦",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1671,
+      "char": "蒼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1672,
+      "char": "翠",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1673,
+      "char": "緋",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1674,
+      "char": "絳",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1675,
+      "char": "橙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1676,
+      "char": "琥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1677,
+      "char": "珀",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1678,
+      "char": "翡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1679,
+      "char": "琉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1680,
+      "char": "璃",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1681,
+      "char": "珊",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1682,
+      "char": "瑚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1683,
+      "char": "瑪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1684,
+      "char": "瑙",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1685,
+      "char": "磬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1686,
+      "char": "瑟",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1687,
+      "char": "箏",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1688,
+      "char": "簫",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1689,
+      "char": "鐺",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1690,
+      "char": "鐸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1691,
+      "char": "茗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1692,
+      "char": "咖",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1693,
+      "char": "啡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1694,
+      "char": "粥",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1695,
+      "char": "羹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1696,
+      "char": "蔬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1697,
+      "char": "棗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1698,
+      "char": "栗",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1699,
+      "char": "柿",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1700,
+      "char": "橘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1701,
+      "char": "柚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1702,
+      "char": "荔",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1703,
+      "char": "莓",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1704,
+      "char": "芒",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1705,
+      "char": "蕉",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1706,
+      "char": "檸",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1707,
+      "char": "檬",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1708,
+      "char": "喵",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1709,
+      "char": "汪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1710,
+      "char": "咕",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1711,
+      "char": "嗷",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1712,
+      "char": "吱",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1713,
+      "char": "嘩",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1714,
+      "char": "啪",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1715,
+      "char": "砰",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1716,
+      "char": "叮",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1717,
+      "char": "噹",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1718,
+      "char": "咚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1719,
+      "char": "鏘",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1720,
+      "char": "嗚",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1721,
+      "char": "嗡",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1722,
+      "char": "嘶",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1723,
+      "char": "吼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1724,
+      "char": "嘯",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1725,
+      "char": "嘆",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1726,
+      "char": "啼",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1727,
+      "char": "泣",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1728,
+      "char": "哭",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1729,
+      "char": "鬧",
+      "pool": "common_trad"
+    },
+    {
+      "idx": 1730,
+      "char": "磅",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1731,
+      "char": "瀰",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1732,
+      "char": "旎",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1733,
+      "char": "氳",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1734,
+      "char": "跎",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1735,
+      "char": "徨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1736,
+      "char": "躇",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1737,
+      "char": "瓏",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1738,
+      "char": "璀",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1739,
+      "char": "瑰",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1740,
+      "char": "婀",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1741,
+      "char": "瀟",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1742,
+      "char": "逸",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1743,
+      "char": "博",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1744,
+      "char": "密",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1745,
+      "char": "寥",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1746,
+      "char": "慷",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1747,
+      "char": "酣",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1748,
+      "char": "淋",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1749,
+      "char": "馥",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1750,
+      "char": "茫",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1751,
+      "char": "礡",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1752,
+      "char": "緲",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1753,
+      "char": "潔",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1754,
+      "char": "皓",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1755,
+      "char": "晦",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1756,
+      "char": "曦",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1757,
+      "char": "嵐",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1758,
+      "char": "霪",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1759,
+      "char": "霂",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1760,
+      "char": "沱",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1761,
+      "char": "瀝",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1762,
+      "char": "湲",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1763,
+      "char": "漪",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1764,
+      "char": "灩",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1765,
+      "char": "湃",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1766,
+      "char": "湍",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1767,
+      "char": "渦",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1768,
+      "char": "溟",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1769,
+      "char": "湛",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1770,
+      "char": "殷",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1771,
+      "char": "練",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1772,
+      "char": "瓊",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1773,
+      "char": "砌",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1774,
+      "char": "梁",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1775,
+      "char": "簷",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1776,
+      "char": "迥",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1777,
+      "char": "扁",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1778,
+      "char": "舵",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1779,
+      "char": "錨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1780,
+      "char": "礁",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1781,
+      "char": "鵬",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1782,
+      "char": "鵠",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1783,
+      "char": "鴦",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1784,
+      "char": "鴒",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1785,
+      "char": "猿",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1786,
+      "char": "噪",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1787,
+      "char": "螢",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1788,
+      "char": "蠹",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1789,
+      "char": "螻",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1790,
+      "char": "嵯",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1791,
+      "char": "崢",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1792,
+      "char": "崎",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1793,
+      "char": "蜿",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1794,
+      "char": "縈",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1795,
+      "char": "靉",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1796,
+      "char": "瘴",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1797,
+      "char": "菁",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1798,
+      "char": "蓊",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1799,
+      "char": "葳",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1800,
+      "char": "菲",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1801,
+      "char": "邂",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1802,
+      "char": "繾",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1803,
+      "char": "纏",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1804,
+      "char": "慕",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1805,
+      "char": "側",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1806,
+      "char": "寐",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1807,
+      "char": "惘",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1808,
+      "char": "噓",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1809,
+      "char": "嗟",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1810,
+      "char": "哽",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1811,
+      "char": "頷",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1812,
+      "char": "凝",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1813,
+      "char": "佇",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1814,
+      "char": "眺",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1815,
+      "char": "躑",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1816,
+      "char": "迤",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1817,
+      "char": "徜",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1818,
+      "char": "遨",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1819,
+      "char": "躬",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1820,
+      "char": "垂",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1821,
+      "char": "弈",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1822,
+      "char": "刻",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1823,
+      "char": "硯",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1824,
+      "char": "帛",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1825,
+      "char": "綺",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1826,
+      "char": "綾",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1827,
+      "char": "襦",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1828,
+      "char": "簪",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1829,
+      "char": "鈿",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1830,
+      "char": "珮",
+      "pool": "literary_trad"
+    },
+    {
+      "idx": 1831,
+      "char": "峠",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1832,
+      "char": "咲",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1833,
+      "char": "働",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1834,
+      "char": "込",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1835,
+      "char": "畠",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1836,
+      "char": "鰯",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1837,
+      "char": "鱈",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1838,
+      "char": "鮎",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1839,
+      "char": "鯉",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1840,
+      "char": "鯛",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1841,
+      "char": "鳩",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1842,
+      "char": "鶯",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1843,
+      "char": "絵",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1844,
+      "char": "観",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1845,
+      "char": "気",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1846,
+      "char": "挙",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1847,
+      "char": "郷",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1848,
+      "char": "軽",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1849,
+      "char": "撃",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1850,
+      "char": "険",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1851,
+      "char": "権",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1852,
+      "char": "厳",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1853,
+      "char": "鉱",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1854,
+      "char": "国",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1855,
+      "char": "剤",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1856,
+      "char": "雑",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1857,
+      "char": "賛",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1858,
+      "char": "辞",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1859,
+      "char": "写",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1860,
+      "char": "寿",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1861,
+      "char": "渋",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1862,
+      "char": "獣",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1863,
+      "char": "処",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1864,
+      "char": "乗",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1865,
+      "char": "剰",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1866,
+      "char": "畳",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1867,
+      "char": "譲",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1868,
+      "char": "寝",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1869,
+      "char": "尽",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1870,
+      "char": "粋",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1871,
+      "char": "枢",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1872,
+      "char": "声",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1873,
+      "char": "斉",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1874,
+      "char": "窃",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1875,
+      "char": "専",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1876,
+      "char": "浅",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1877,
+      "char": "繊",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1878,
+      "char": "祖",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1879,
+      "char": "双",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1880,
+      "char": "装",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1881,
+      "char": "蔵",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1882,
+      "char": "荘",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1883,
+      "char": "滞",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1884,
+      "char": "沢",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1885,
+      "char": "団",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1886,
+      "char": "断",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1887,
+      "char": "昼",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1888,
+      "char": "庁",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1889,
+      "char": "逓",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1890,
+      "char": "伝",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1891,
+      "char": "党",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1892,
+      "char": "灯",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1893,
+      "char": "独",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1894,
+      "char": "届",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1895,
+      "char": "弐",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1896,
+      "char": "覇",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1897,
+      "char": "拝",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1898,
+      "char": "発",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1899,
+      "char": "抜",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1900,
+      "char": "蛮",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1901,
+      "char": "変",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1902,
+      "char": "歩",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1903,
+      "char": "豊",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1904,
+      "char": "没",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1905,
+      "char": "万",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1906,
+      "char": "黙",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1907,
+      "char": "訳",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1908,
+      "char": "誉",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1909,
+      "char": "様",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1910,
+      "char": "両",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1911,
+      "char": "礼",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1912,
+      "char": "暦",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1913,
+      "char": "炉",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1914,
+      "char": "楼",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1915,
+      "char": "湾",
+      "pool": "jp_kanji"
+    },
+    {
+      "idx": 1916,
+      "char": "靐",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1917,
+      "char": "齉",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1918,
+      "char": "驫",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1919,
+      "char": "猋",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1920,
+      "char": "靌",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1921,
+      "char": "彑",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1922,
+      "char": "羕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1923,
+      "char": "艸",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1924,
+      "char": "朢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1925,
+      "char": "朧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1926,
+      "char": "曄",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1927,
+      "char": "晈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1928,
+      "char": "旻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1929,
+      "char": "熀",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1930,
+      "char": "熾",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1931,
+      "char": "燼",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1932,
+      "char": "燧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1933,
+      "char": "爻",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1934,
+      "char": "牗",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1935,
+      "char": "犖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1936,
+      "char": "狅",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1937,
+      "char": "狿",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1938,
+      "char": "獃",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1939,
+      "char": "玊",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1940,
+      "char": "琀",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1941,
+      "char": "琄",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1942,
+      "char": "琳",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1943,
+      "char": "瑅",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1944,
+      "char": "瑋",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1945,
+      "char": "瑲",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1946,
+      "char": "瑹",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1947,
+      "char": "璅",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1948,
+      "char": "璈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1949,
+      "char": "璊",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1950,
+      "char": "璌",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1951,
+      "char": "璛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1952,
+      "char": "璞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1953,
+      "char": "璠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1954,
+      "char": "璣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1955,
+      "char": "璩",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1956,
+      "char": "璯",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1957,
+      "char": "璸",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1958,
+      "char": "璼",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1959,
+      "char": "璿",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1960,
+      "char": "瓅",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1961,
+      "char": "瓈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1962,
+      "char": "瓎",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1963,
+      "char": "瓓",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1964,
+      "char": "瓛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1965,
+      "char": "瓟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1966,
+      "char": "瓢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1967,
+      "char": "瓨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1968,
+      "char": "瓰",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1969,
+      "char": "瓲",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1970,
+      "char": "甀",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1971,
+      "char": "甃",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1972,
+      "char": "甇",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1973,
+      "char": "甉",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1974,
+      "char": "甌",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1975,
+      "char": "甐",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1976,
+      "char": "甒",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1977,
+      "char": "甕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1978,
+      "char": "甗",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1979,
+      "char": "甝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1980,
+      "char": "甬",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1981,
+      "char": "甡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1982,
+      "char": "甥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1983,
+      "char": "甫",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1984,
+      "char": "闕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1985,
+      "char": "闢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1986,
+      "char": "闟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1987,
+      "char": "闣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1988,
+      "char": "闥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1989,
+      "char": "阪",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1990,
+      "char": "阰",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1991,
+      "char": "阱",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1992,
+      "char": "陘",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1993,
+      "char": "陟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1994,
+      "char": "陧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1995,
+      "char": "陭",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1996,
+      "char": "陱",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1997,
+      "char": "靟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1998,
+      "char": "靤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 1999,
+      "char": "靧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2000,
+      "char": "靪",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2001,
+      "char": "靬",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2002,
+      "char": "靮",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2003,
+      "char": "靰",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2004,
+      "char": "靲",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2005,
+      "char": "靴",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2006,
+      "char": "靶",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2007,
+      "char": "靸",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2008,
+      "char": "靺",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2009,
+      "char": "靼",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2010,
+      "char": "靾",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2011,
+      "char": "韂",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2012,
+      "char": "韅",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2013,
+      "char": "韇",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2014,
+      "char": "韉",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2015,
+      "char": "韋",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2016,
+      "char": "韍",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2017,
+      "char": "韏",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2018,
+      "char": "韑",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2019,
+      "char": "韓",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2020,
+      "char": "韕",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2021,
+      "char": "韗",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2022,
+      "char": "韙",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2023,
+      "char": "韛",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2024,
+      "char": "韝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2025,
+      "char": "韟",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2026,
+      "char": "韡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2027,
+      "char": "韣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2028,
+      "char": "韥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2029,
+      "char": "韮",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2030,
+      "char": "韯",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2031,
+      "char": "韱",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2032,
+      "char": "韴",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2033,
+      "char": "韶",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2034,
+      "char": "韸",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2035,
+      "char": "韺",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2036,
+      "char": "韽",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2037,
+      "char": "頀",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2038,
+      "char": "鬖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2039,
+      "char": "鬘",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2040,
+      "char": "鬚",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2041,
+      "char": "鬜",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2042,
+      "char": "鬞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2043,
+      "char": "鬠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2044,
+      "char": "鬢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2045,
+      "char": "鬥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2046,
+      "char": "鬨",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2047,
+      "char": "鬪",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2048,
+      "char": "鬬",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2049,
+      "char": "鬮",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2050,
+      "char": "鬰",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2051,
+      "char": "鬳",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2052,
+      "char": "鸈",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2053,
+      "char": "鸊",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2054,
+      "char": "鸌",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2055,
+      "char": "鸎",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2056,
+      "char": "鸐",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2057,
+      "char": "鸒",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2058,
+      "char": "鸔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2059,
+      "char": "鸖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2060,
+      "char": "鸘",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2061,
+      "char": "鸚",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2062,
+      "char": "鸜",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2063,
+      "char": "鸞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2064,
+      "char": "鸧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2065,
+      "char": "鼏",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2066,
+      "char": "鼑",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2067,
+      "char": "鼔",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2068,
+      "char": "鼖",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2069,
+      "char": "鼘",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2070,
+      "char": "鼚",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2071,
+      "char": "鼜",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2072,
+      "char": "鼞",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2073,
+      "char": "鼡",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2074,
+      "char": "鼣",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2075,
+      "char": "鼥",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2076,
+      "char": "鼧",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2077,
+      "char": "鼩",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2078,
+      "char": "龝",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2079,
+      "char": "龠",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2080,
+      "char": "龢",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2081,
+      "char": "龤",
+      "pool": "archaic"
+    },
+    {
+      "idx": 2082,
+      "char": "い",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2083,
+      "char": "え",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2084,
+      "char": "か",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2085,
+      "char": "く",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2086,
+      "char": "こ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2087,
+      "char": "し",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2088,
+      "char": "せ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2089,
+      "char": "た",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2090,
+      "char": "つ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2091,
+      "char": "と",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2092,
+      "char": "に",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2093,
+      "char": "ね",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2094,
+      "char": "は",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2095,
+      "char": "ふ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2096,
+      "char": "ほ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2097,
+      "char": "み",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2098,
+      "char": "め",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2099,
+      "char": "や",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2100,
+      "char": "よ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2101,
+      "char": "り",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2102,
+      "char": "れ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2103,
+      "char": "わ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2104,
+      "char": "ん",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2105,
+      "char": "イ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2106,
+      "char": "エ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2107,
+      "char": "カ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2108,
+      "char": "ク",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2109,
+      "char": "コ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2110,
+      "char": "シ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2111,
+      "char": "セ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2112,
+      "char": "タ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2113,
+      "char": "ツ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2114,
+      "char": "ト",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2115,
+      "char": "ニ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2116,
+      "char": "ネ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2117,
+      "char": "ハ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2118,
+      "char": "フ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2119,
+      "char": "ホ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2120,
+      "char": "ミ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2121,
+      "char": "メ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2122,
+      "char": "ヤ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2123,
+      "char": "ヨ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2124,
+      "char": "リ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2125,
+      "char": "レ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2126,
+      "char": "ワ",
+      "pool": "jp_kana"
+    },
+    {
+      "idx": 2127,
+      "char": "ン",
+      "pool": "jp_kana"
+    }
+  ]
+}
